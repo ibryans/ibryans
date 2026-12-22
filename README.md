@@ -1,6 +1,6 @@
 <a href="https://www.bsoliveira.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bryan-dark.svg"><img src="assets/bryan-light.svg" width="100%" alt="Bryan Oliveira. A light sweeps across the source code of his website and reveals his name and portrait."></picture></a>
 
-Frontend developer from Belo Horizonte, Brazil. I work with Vue 3, Nuxt and TypeScript.
+Frontend developer from Belo Horizonte, Brazil 🇧🇷. I work with Vue 3, Nuxt and TypeScript projects, and also with .NET and Node.js APIs
 
 <table>
 <tr>
