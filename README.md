@@ -1,13 +1,13 @@
-# Bryan Santos Oliveira
+<a href="https://www.bsoliveira.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bryan-dark.svg"><img src="assets/bryan-light.svg" width="100%" alt="Bryan Oliveira. A light sweeps across the source code of his website and reveals his name and portrait."></picture></a>
 
-[![Email Badge](https://img.shields.io/badge/-Email-d44638?style=flat&logo=Gmail&logoColor=white&link=mailto:bsoliveira@proton.me)](mailto:bsoliveira@proton.me)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/ibryans/)](https://www.linkedin.com/in/ibryans/)
-------
+Frontend developer from Belo Horizonte, Brazil. I work with Vue 3, Nuxt and TypeScript.
 
-<!-- **ibryans/ibryans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.-->
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://cashly-flame.vercel.app"><img src="assets/cashly.png" alt="Cashly sales screen"></a><br><b><a href="https://cashly-flame.vercel.app">Cashly</a></b><br>Cash control for small shops. A neighbourhood stationery shop runs on it every day.</td>
+<td width="33%" valign="top"><a href="https://unriddle.net"><img src="assets/unriddle.png" alt="Unriddle home page"></a><br><b><a href="https://unriddle.net">Unriddle</a></b><br>A riddle game where the browser is the board. The first levels are gentle. The others are not.</td>
+<td width="33%" valign="top"><a href="https://www.bsoliveira.com"><img src="assets/site.png" alt="bsoliveira.com home page"></a><br><b><a href="https://www.bsoliveira.com">bsoliveira.com</a></b><br>My website. The portrait above is written in its <a href="https://github.com/ibryans/ibryans.github.io">source code</a>.</td>
+</tr>
+</table>
 
-⚡ Frontend Engineer, UI/UX designer and Computer Scientist
-
-🎓 PUC Minas - Computer Science
-
-![Vuejs](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)  ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)  ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)  ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+[Email](mailto:bsoliveira@proton.me), [LinkedIn](https://www.linkedin.com/in/ibryans/), [Bluesky](https://bsky.app/profile/bsoliveira.com)
