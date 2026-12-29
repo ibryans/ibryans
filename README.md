@@ -1,4 +1,6 @@
-<a href="https://www.bsoliveira.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bryan-dark.svg"><img src="assets/bryan-light.svg" width="100%" alt="Bryan Oliveira. A light sweeps across the source code of his website and reveals his name and portrait."></picture></a>
+## What's up? I'm Bryan
+
+[![Meu perfil em The Last Devs](https://the-last-devs.vercel.app/api/card/20c93a39-53ee-4542-9569-f38973dd858f?lang=pt-BR)](https://the-last-devs.vercel.app/)
 
 Frontend software engineer from Belo Horizonte, Brazil 🇧🇷. I work with Vue 3, Nuxt and TypeScript, and also with .NET and Node.js APIs.
 
